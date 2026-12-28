@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Friends Party Arcade</title>
+  <meta name="theme-color" content="#0b0820" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="topbar">
+    <button class="brand" data-action="home">
+      <span class="brand-badge">★</span>
+      <span id="brand-title">FRIENDS PARTY ARCADE</span>
+    </button>
+    <div class="topbar-actions">
+      <span id="room-pill" class="room-pill" hidden></span>
+      <button class="icon-btn" id="btn-mute" data-action="toggle-mute" title="Toggle narrator voice" aria-label="Toggle narrator voice">🔊</button>
+      <button class="icon-btn" id="btn-full" data-action="fullscreen" title="Fullscreen" aria-label="Fullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+  <aside id="toast" class="toast" aria-live="polite"></aside>
+
+  <script src="qrcode.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

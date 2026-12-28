@@ -1,0 +1,29 @@
+{
+  "name": "friends-party-arcade",
+  "version": "1.0.0",
+  "description": "Turn your friends into a TV party game: scan a QR code to play on phones. Edit one JSON file. Free, local, no API keys.",
+  "type": "module",
+  "author": "Hector Silva",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node --watch server/index.mjs",
+    "validate-config": "node scripts/validate-config.mjs",
+    "validate": "node scripts/validate-config.mjs",
+    "setup-friends": "node scripts/setup-friends.mjs",
+    "generate-voices": "node scripts/generate-voices.mjs",
+    "privacy-check": "node scripts/privacy-check.mjs",
+    "test": "node --test tests/config.test.mjs tests/engine.test.mjs tests/server.test.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "record-demo": "node scripts/record-demo.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

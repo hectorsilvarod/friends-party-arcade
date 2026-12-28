@@ -1,0 +1,317 @@
+{
+  "$schema": "./friends.config.schema.json",
+  "schemaVersion": 1,
+  "game": {
+    "title": "Friends Party Arcade",
+    "tagline": "Scan the QR code. Trust nobody. Blame your friends.",
+    "hostName": "N.O.V.A.",
+    "hangoutSpot": "Starlight Diner",
+    "roastLevel": 3,
+    "theme": "neon-space"
+  },
+  "lobby": {
+    "allowPartialCrew": true
+  },
+  "players": [
+    {
+      "id": "maya",
+      "name": "Maya",
+      "nickname": "Captain Chaos",
+      "pronouns": "she/her",
+      "color": "#ffbf26",
+      "emoji": "🚀",
+      "role": "The Planner",
+      "bio": "Color-codes the group itinerary, then loses her keys five minutes before departure.",
+      "jokes": [
+        "Maya made a 14-tab spreadsheet for a 20-minute dinner run.",
+        "Maya says 'leaving now' while still putting on her shoes."
+      ],
+      "winLines": [
+        "Maya wins — expect a celebratory PowerPoint by morning.",
+        "Spreadsheet supremacy confirmed. Maya takes the crown."
+      ],
+      "missLines": [
+        "Maya is already editing the timeline to pretend that never happened.",
+        "That did not follow Maya's color-coded schedule."
+      ]
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "nickname": "DJ Aux",
+      "pronouns": "he/him",
+      "color": "#4ddaff",
+      "emoji": "🎧",
+      "role": "The Strategist",
+      "bio": "Swears he has a foolproof plan until the countdown hits three seconds.",
+      "jokes": [
+        "Jordan spent ten minutes picking the walk-up song instead of reading the instructions.",
+        "Jordan called that a calculated risk. The math disagrees."
+      ],
+      "winLines": [
+        "Jordan pulls it off and immediately requests a slow-motion replay.",
+        "DJ Aux drops the mic and takes the round."
+      ],
+      "missLines": [
+        "Jordan blames lag. We are on local Wi-Fi.",
+        "Bold strategy from Jordan. Terrible execution."
+      ]
+    },
+    {
+      "id": "priya",
+      "name": "Priya",
+      "nickname": "The Detective",
+      "pronouns": "she/her",
+      "color": "#ff72c6",
+      "emoji": "🔍",
+      "role": "The Critic",
+      "bio": "Spots every bluff in two seconds flat and keeps receipts from three summers ago.",
+      "jokes": [
+        "Priya already has a three-point indictment ready for the next vote.",
+        "Priya said 'interesting choice' and the whole room froze."
+      ],
+      "winLines": [
+        "Case closed. Priya saw that coming three rounds ago.",
+        "Priya takes the win without breaking a sweat."
+      ],
+      "missLines": [
+        "Even the Detective misses one — frame this moment immediately.",
+        "Priya is silently taking notes on who caused that."
+      ]
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "nickname": "Snack Chief",
+      "pronouns": "they/them",
+      "color": "#6be5a6",
+      "emoji": "🌮",
+      "role": "The Wildcard",
+      "bio": "Always brings the best snacks and the most chaotic tie-breaking votes.",
+      "jokes": [
+        "Sam voted purely for maximum drama and zero regrets.",
+        "Sam is eating nachos with one hand and saving the ship with the other."
+      ],
+      "winLines": [
+        "Snack Chief reigns supreme! Victory tacos are mandatory.",
+        "Pure chaotic brilliance from Sam."
+      ],
+      "missLines": [
+        "Sam had salsa on their thumb — totally valid excuse.",
+        "Chaos giveth, and chaos taketh away from Sam."
+      ]
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "nickname": "Overtime",
+      "pronouns": "he/him",
+      "color": "#ff7a45",
+      "emoji": "⚡",
+      "role": "The Clutch",
+      "bio": "Quiet all round until pulling a ridiculous buzzer-beater at 0.2 seconds.",
+      "jokes": [
+        "Leo hasn't blinked since the tutorial started.",
+        "Leo turned a friendly warm-up into the world finals."
+      ],
+      "winLines": [
+        "Clutch gene activated — Leo steals the spotlight!",
+        "Overtime delivers right on schedule."
+      ],
+      "missLines": [
+        "Leo wanted a rematch before the error sound even finished.",
+        "Not quite buzzer-beater magic from Leo this time."
+      ]
+    }
+  ],
+  "couples": [
+    {
+      "a": "maya",
+      "b": "jordan",
+      "name": "Maya & Jordan"
+    },
+    {
+      "a": "priya",
+      "b": "sam",
+      "name": "Priya & Sam"
+    }
+  ],
+  "modes": {
+    "campaign": true,
+    "trust": true,
+    "court": true,
+    "therapy": true,
+    "imposter": true
+  },
+  "story": {
+    "title": "Mission Meltdown",
+    "destination": "Starlight Diner",
+    "vehicle": "shuttle",
+    "intro": "N.O.V.A. here. Humanity's top astronauts were busy, so you got the keys to the shuttle. Keep the systems alive and make it back to Starlight Diner before they stop serving waffles.",
+    "chapters": [
+      {
+        "title": "Rough Liftoff",
+        "blurb": "Everything is beeping and nobody read the manual."
+      },
+      {
+        "title": "Signal Scramble",
+        "blurb": "Someone is jamming the comms — or just mashing buttons."
+      },
+      {
+        "title": "The Rescue Rover",
+        "blurb": "The backup rover is rattling like a shopping cart in orbit."
+      },
+      {
+        "title": "Trust Nobody",
+        "blurb": "One crewmate is secretly sabotaging the repairs."
+      },
+      {
+        "title": "Final Burn",
+        "blurb": "Synchronize the jump and land before midnight."
+      }
+    ]
+  },
+  "prompts": {
+    "mode": "append",
+    "court": [
+      "Who is most likely to say 'five minutes away' before leaving the house?",
+      "Who would survive the longest in a zombie apocalypse purely by accident?",
+      "Who is most likely to start a group debate over where to eat for 45 minutes?",
+      "Who would accidentally reply-all to a company-wide email?",
+      "Who is most likely to lose their phone while holding it?",
+      "Who takes a casual board game way too seriously?",
+      "Who is most likely to adopt a stray raccoon and name it immediately?",
+      "Who would get voted off a reality show first for talking too much strategy?",
+      "Who is most likely to spend $40 on snacks for a 10-minute movie?",
+      "Who would forget the password to a Wi-Fi network they created?"
+    ],
+    "imposter": [
+      {
+        "kind": "choice",
+        "crew": "Which snack disappears first at game night?",
+        "fake": "Which snack always gets left behind?",
+        "opts": [
+          "Nachos",
+          "Pizza",
+          "Cookies",
+          "Pretzels"
+        ]
+      },
+      {
+        "kind": "choice",
+        "crew": "Best late-night order at Starlight Diner?",
+        "fake": "Worst order to eat in a moving car?",
+        "opts": [
+          "Waffles",
+          "Burgers",
+          "Milkshake",
+          "Fries"
+        ]
+      },
+      {
+        "kind": "choice",
+        "crew": "Who would you trust to drive in a snowstorm?",
+        "fake": "Who should NEVER be allowed near the aux cord?",
+        "opts": [
+          "Maya",
+          "Jordan",
+          "Priya",
+          "Sam"
+        ]
+      },
+      {
+        "kind": "choice",
+        "crew": "Best way to spend a sudden day off?",
+        "fake": "Most stressful weekend chore?",
+        "opts": [
+          "Beach trip",
+          "Sleeping in",
+          "Road trip",
+          "Gaming marathon"
+        ]
+      },
+      {
+        "kind": "rate",
+        "crew": "Rate how competitive this friend group is (1–10).",
+        "fake": "Rate how punctual this friend group is (1–10).",
+        "low": "Chill",
+        "high": "Unhinged"
+      },
+      {
+        "kind": "rate",
+        "crew": "Rate how good your poker face is (1–10).",
+        "fake": "Rate how likely you are to spill a secret (1–10).",
+        "low": "Zero",
+        "high": "Pro"
+      },
+      {
+        "kind": "word",
+        "crew": "Type a one-word theme for our next group trip.",
+        "fake": "Type a one-word description of Monday morning."
+      },
+      {
+        "kind": "choice",
+        "crew": "What breaks first on a road trip?",
+        "fake": "What saves a boring road trip?",
+        "opts": [
+          "The playlist",
+          "The GPS",
+          "The snack cooler",
+          "The group chat"
+        ]
+      }
+    ],
+    "couples": [
+      {
+        "q": "At {hangoutSpot}, what does {subject} order first?",
+        "opts": [
+          "Something sweet",
+          "Something savory"
+        ]
+      },
+      {
+        "q": "When running late, what is {subject} usually doing?",
+        "opts": [
+          "Checking their phone",
+          "Looking for keys or shoes"
+        ]
+      },
+      {
+        "q": "On a long drive, how does {subject} handle navigation?",
+        "opts": [
+          "Trusts the GPS blindly",
+          "Insists they know a shortcut"
+        ]
+      },
+      {
+        "q": "When picking a movie, what does {subject} actually want?",
+        "opts": [
+          "A comfort rewatch",
+          "Something brand new"
+        ]
+      },
+      {
+        "q": "In a crisis, what is {subject}'s first instinct?",
+        "opts": [
+          "Make a checklist",
+          "Wing it with pure confidence"
+        ]
+      },
+      {
+        "q": "How does {subject} respond to a spicy group-chat message?",
+        "opts": [
+          "Instant paragraph reply",
+          "Lurks and reacts with one emoji"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "emergencyCourt": true,
+    "nextNightMemory": true,
+    "postgameRecap": true
+  },
+  "audio": {
+    "provider": "auto"
+  }
+}
