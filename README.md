@@ -5,7 +5,9 @@
 [![Zero API Keys](https://img.shields.io/badge/API%20Keys-None%20Required-4ddaff)](#3-tier-narrator-voices-optional)
 [![Players](https://img.shields.io/badge/Players-4%E2%80%936-ff72c6)](#5-party-modes-included)
 
-**Turn your friends into a TV party game: scan a QR code to play on phones. Edit one JSON file. Free, local, no API keys.**
+**Build a deeply personal TV + phone party game starring your real friends — customize it however you want.**
+
+Make it as light or as brutally personal as you like: plug in your crew's real names, nicknames, couples, inside jokes, photos, and even a custom or cloned host voice — by editing one JSON file or letting AI interview you about your friends in 2 minutes. Scan a QR code to play on phones. Free, local, zero accounts, no API keys required.
 
 ![Friends Party Arcade — TV + Phone Split-Screen Demo](assets/demo.gif)
 
